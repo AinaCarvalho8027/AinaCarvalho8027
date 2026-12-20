@@ -1,16 +1,15 @@
-## Hi there 👋
+# Howdy, I'm AinaCarvalho8027 🧠
 
-<!--
-**AinaCarvalho8027/AinaCarvalho8027** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source maintainer who loves baking bread and football
 
-Here are some ideas to get you started:
+Computer engineering student · Rust & WebAssembly · kayaking & fishing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** Elixir, Haskell, Go & PostgreSQL, Python & SQL, Go, Zig, Dart
+
+**Right now:** Learning Kotlin and R; Building a Rust rewrite of something; Exploring open source.
+
+**Quick intro:** Open-source maintainer · Haskell.
+
+---
+
+_Programs must be written for people to read. — Harold Abelson_
